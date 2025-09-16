@@ -1,0 +1,77 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(white, #d4fcd4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.game-container {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  overflow: hidden;
+  background: #f7f7f7;
+  border-bottom: 10px solid #7a3b0f;
+}
+
+#dino {
+  position: absolute;
+  left: 50px;
+  bottom: 10px;
+  width: 50px;
+  height: 50px;
+  background: url(./dd.webp) no-repeat center/cover;
+}
+
+#obstacle {
+  position: absolute;
+  right: -60px;
+  bottom: 10px;
+  width: 40px;
+  height: 60px;
+  background: url("./pipe.jpeg") no-repeat center/cover;
+  animation: move 2s linear infinite;
+}
+
+@keyframes move {
+  from { right: -60px; }
+  to { right: 100%; }
+}
+
+#score {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  background: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+#game-over {
+  display: none;
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #fff7e6;
+  border: 2px dashed red;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+#restart {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: #4caf50;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
